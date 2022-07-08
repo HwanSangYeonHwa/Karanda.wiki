@@ -1,1 +1,5 @@
 Welcome to the Karanda wiki!
+
+## Index of notable sections
+* [설치](https://github.com/HwanSangYeonHwa/Karanda/wiki/%EC%84%A4%EC%B9%98)
+* [업데이트](https://github.com/HwanSangYeonHwa/Karanda/wiki/%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
