@@ -26,9 +26,7 @@ PWA(Progressive web applications)란 데스크탑 또는 모바일 장치에서 
 1. Chrome 브라우저에서 [https://hwansangyeonhwa.github.io/Karanda](https://hwansangyeonhwa.github.io/Karanda)에 접속
 2. 오른쪽 상단의 쓰리닷 메뉴 선택
 3. 메뉴에서 `앱 설치` 선택
-<center>
 <img src="https://user-images.githubusercontent.com/97436524/176835076-c28e911c-02d3-4776-be0c-405badcce6d4.gif" width="30%" height="30%"/>
-</center>
 
 ### Desktop
 1. Chrome 브라우저에서 [https://hwansangyeonhwa.github.io/Karanda](https://hwansangyeonhwa.github.io/Karanda)에 접속
