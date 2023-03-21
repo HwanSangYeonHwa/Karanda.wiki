@@ -5,7 +5,7 @@
 
 ![image](https://user-images.githubusercontent.com/97436524/226538692-4ac6b52d-eab8-451e-9f20-da1f989a4671.png)
 
-## 목차
+# 목차
 ### Guide
  - [Installation](https://github.com/HwanSangYeonHwa/Karanda/wiki/Installation)
  - [Update(Desktop only)](https://github.com/HwanSangYeonHwa/Karanda/wiki/Update)
