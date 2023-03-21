@@ -1,5 +1,5 @@
 # 시카라키아 아홉문장 계산기
-![image](https://user-images.githubusercontent.com/97436524/226544551-eb20ebd2-25dc-41f4-9060-b62901ec71ed.png)
+![image](https://user-images.githubusercontent.com/97436524/226545521-5c588e73-5dfa-4e18-8a58-b985f17067d9.png)
 
 **시카라키아 아홉문장 계산기**는 시카라키아 메인퀘스트 진행 중 나오는 **9가지 정의** 실타래 기믹 풀이를 위한 계산기입니다.
 
