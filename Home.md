@@ -1,6 +1,6 @@
-Welcome to the Karanda wiki!
 ![karanda_mix](https://user-images.githubusercontent.com/97436524/226518401-32ee6f8f-3ab1-4dbe-bca0-c93be47e3c63.png)
 
+# Preview
 ![image](https://user-images.githubusercontent.com/97436524/226538692-4ac6b52d-eab8-451e-9f20-da1f989a4671.png)
 
 ## Index of notable sections
