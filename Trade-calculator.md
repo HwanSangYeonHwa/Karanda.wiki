@@ -42,7 +42,7 @@
 **까마귀 주화 효율 계산기**에서는 교역을 통한 은화 대비 까마귀 주화의 효율을 계산해볼 수 있습니다.
 
 ## 교섭력 계산기
-![image](https://user-images.githubusercontent.com/97436524/226577400-4dec2bc7-22d3-48ed-ab38-2e8c8a32986f.png)
+![image](https://user-images.githubusercontent.com/97436524/226842920-52762cbf-eb23-4aad-868f-151e7afcb771.png)
 
 **교섭력 계산기**에서는 각 교역의 횟수를 입력해서 필요한 교섭력을 미리 확인해볼 수 있습니다.
 
