@@ -1,1 +1,1 @@
-[www.karanda.kr](www.karanda.kr) Copyright © 2022-present by 햄뮤
+Copyright © 2022-present by 햄뮤
