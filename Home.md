@@ -1,7 +1,8 @@
 ![karanda_mix](https://user-images.githubusercontent.com/97436524/226518401-32ee6f8f-3ab1-4dbe-bca0-c93be47e3c63.png)
 
 # Preview
-![home](https://github.com/HwanSangYeonHwa/Karanda/assets/97436524/bfdc7325-ed99-4fde-9ab1-4144a7ea7564)
+![home](https://github.com/HwanSangYeonHwa/Karanda/assets/97436524/759aa752-2272-416e-80da-82ab3bdebea1)
+
 
 # 목차
 ### Guide
