@@ -1,5 +1,5 @@
 # 선박 증축 재료 현황
-![image](https://user-images.githubusercontent.com/97436524/226539060-2bea5aad-7dab-4ab3-b581-c4e44b8103cd.png)
+![image](https://github.com/HwanSangYeonHwa/Karanda/assets/97436524/8ee898dc-97d0-4350-9028-f379d1c672f5)
 
 **선박 증축 재료 현황**에서는 보유한 증축 재료들의 갯수를 입력해 원하는 중범선을 만들기 위해서 재료를 얼마나 모았는지 시각적으로 확인할 수 있습니다.
 
