@@ -14,5 +14,6 @@
  - [물물교환 계산기](https://github.com/HwanSangYeonHwa/Karanda/wiki/Trade-calculator)
  - [예약 종료](https://github.com/HwanSangYeonHwa/Karanda/wiki/Shutdown-scheduler)
  - [시카라키아 컬러 카운터](https://github.com/HwanSangYeonHwa/Karanda/wiki/Sycrakea-color-counter)
+ - [마레타 현황 (임시)](https://github.com/HwanSangYeonHwa/Karanda/wiki/Maretta-status)
 
 <br/>
