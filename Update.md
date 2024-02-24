@@ -1,5 +1,5 @@
 ## 업데이트 방법(Desktop only)
-> **INFO**/
+> **INFO**\
 > 2.5.2 버전부터는 Karanda 실행 시 자동으로 업데이트를 진행합니다.
 
 > 해당 업데이트 방법은 `SetupKaranda.exe`를 통해서 Karanda를 설치했을 경우에만 유효합니다.
