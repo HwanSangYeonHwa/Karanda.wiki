@@ -1,10 +1,10 @@
 ## 웹
-웹 브라우저에서 [https://hwansangyeonhwa.github.io/Karanda](https://hwansangyeonhwa.github.io/Karanda)에 접속합니다.
+웹 브라우저에서 [https://karanda.kr](https://karanda.kr)에 접속합니다.
 > Chrome 브라우저를 기준으로 제작되었습니다.
 
 ## Windows Desktop
 
-### Setup installer 방식
+### Setup installer 방식 최신 버전 다운로드
 1. [https://github.com/HwanSangYeonHwa/Karanda/releases/latest](https://github.com/HwanSangYeonHwa/Karanda/releases/latest)에 접속해서 `SetupKaranda.exe` 다운로드
 2. 다운로드가 완료되면 `SetupKaranda.exe` 실행
 3. 계속 `Next`누르면 완료
@@ -15,6 +15,8 @@
 2. 원하는 폴더에 압축 해제
 3. 압축 해제된 폴더 안에서 `Karanda` 또는 `Karanda.exe` 실행
 > Release 내부 폴더의 이름을 변경하거나 파일 이름 수정 또는 위치를 이동할 경우 정상적으로 동작하지 않을 수 있습니다.
+
+> 압축 파일 방식은 더이상 지원되지 않습니다. (2.5.2 버전부터)
 
 ## PWA
 PWA(Progressive web applications)란 데스크탑 또는 모바일 장치에서 네이티브 앱과 유사한 사용자 경험을 제공하는 웹 앱
@@ -29,6 +31,6 @@ PWA(Progressive web applications)란 데스크탑 또는 모바일 장치에서 
 <img src="https://user-images.githubusercontent.com/97436524/176835076-c28e911c-02d3-4776-be0c-405badcce6d4.gif" width="30%" height="30%"/>
 
 ### Desktop
-1. Chrome 브라우저에서 [https://hwansangyeonhwa.github.io/Karanda](https://hwansangyeonhwa.github.io/Karanda)에 접속
+1. Chrome 브라우저에서 [https://karanda.kr](https://karanda.kr)에 접속
 2. 브라우저 주소창의 즐겨찾기 버튼 왼쪽에서 `Karanda 설치` 선택
 > PWA Desktop은 Window Desktop버전(.exe)파일과는 다름
