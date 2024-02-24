@@ -1,5 +1,5 @@
 # 말 성장치 계산기
-![image](https://user-images.githubusercontent.com/97436524/226543731-501db99d-a54b-4cc4-a228-b336a7097766.png)
+![image](https://github.com/HwanSangYeonHwa/Karanda/assets/97436524/e6d208ca-080c-4aef-a603-21c6a4e9188f)
 
 **말 성장치 계산기**에서는 현재 말 스탯을 입력해 각 스탯별 평균 성장치와 그에 따른 평가를 확인할 수 있습니다.
 
